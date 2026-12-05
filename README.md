@@ -2,9 +2,9 @@
 
 纯 HTML + CSS 的静态展示站，共 **15 个页面**，无 JavaScript、无框架、无付费依赖。可直接双击 `index.html` 预览。
 
-**部署后的目标网址：** <https://oliviazhang387.github.io/m8nborn-cues/>（尚未发布）  
-**目标 GitHub 仓库：** <https://github.com/oliviazhang387/m8nborn-cues>（尚未创建）  
-**在线修改：** 发布后打开仓库 → 点进文件 → 右上角铅笔；或按 `.` 进入 github.dev 批量编辑。
+**正式网址：** <https://oliviazhang387.github.io/m8nborn-cues/>  
+**GitHub 仓库：** <https://github.com/oliviazhang387/m8nborn-cues>  
+**在线修改：** 打开仓库 → 点进文件 → 右上角铅笔；或按 `.` 进入 github.dev 批量编辑。
 
 ## 页面结构
 
@@ -36,13 +36,11 @@ python3 -m http.server 8080
 
 免费 GitHub Pages 需要一个 GitHub 账号，并发布为 **Public（公开）仓库**。注册和登录必须由你本人完成，不要把账号密码交给任何人。
 
-部署完成后的网址应为：
+网站已经上线（2026-12-05）：
 
 ```text
 https://oliviazhang387.github.io/m8nborn-cues/
 ```
-
-当前状态：网站文件和 GitHub Pages 所需配置已全部做好；因为当前网络无法访问 GitHub 授权页，仓库和 Pages 尚未创建。
 
 如果以后需要重新部署或迁移到另一个账号，步骤是：
 

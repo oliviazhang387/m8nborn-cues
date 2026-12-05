@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oliviazhang387.github.io/m8nborn-cues/sitemap.xml

@@ -89,9 +89,10 @@ GitHub Pages 没有网站后台，所以不能像 WordPress 一样在正式网�
 4. 图片建议：长宽比接近原图、**1600px 左右宽、白底、300KB 以内**
 5. Commit changes
 
-首页主图：`assets/img/hero-cues.jpg`  
+首页主图：`assets/img/hero-3d-desktop.jpg`（桌面）/ `assets/img/hero-3d-mobile.jpg`（手机）  
 工厂图：`assets/img/factory-building.jpg`、`assembly-line.jpg`、`workshop.jpg`、`shaft-room.jpg`  
 细节图：`assets/img/carbon-detail.jpg`、`joint-detail.jpg`
+旧版首页图：`assets/img/hero-cues.jpg`（已不再被首页引用，可保留作备份）
 
 ### 改 WhatsApp / 邮箱 / 微信
 

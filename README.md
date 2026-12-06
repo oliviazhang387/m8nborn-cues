@@ -20,6 +20,32 @@
 
 产品详情页对应：Onyx、Crimson、Emerald、Azure、Amethyst、Amber、Blush、Ivory、Carbon。
 
+## 2026-12-06 产品图片更新
+
+已把新提供的白底产品图整理并接入网站：
+
+- 9 款主线产品主图已替换为竖版白底图，统一为 **1200 × 1600（3:4）** 画布
+- 产品页新增 **9 张 Additional finishes / 更多饰面** 参考图，展示在 9 款主产品之后
+- 重复图片未重复上传
+- 原图仍保留在工作区备份，不放进公开仓库
+
+产品图对应关系：
+
+| 页面型号 | 图片文件 | 对应原图 |
+|---|---|---|
+| M8-C01 Onyx | `m8-c01.jpg` | 黑底象牙色点纹 / gold crest |
+| M8-C02 Crimson | `m8-c02.jpg` | 黑底红色点纹 |
+| M8-C03 Emerald | `m8-c03.jpg` | 黑底绿色点纹 |
+| M8-C04 Azure | `m8-c04.jpg` | 深蓝后把 |
+| M8-C05 Amethyst | `m8-c05.jpg` | 深紫后把 |
+| M8-C06 Amber | `m8-c06.jpg` | 金色后把 |
+| M8-C07 Blush | `m8-c07.jpg` | 粉色后把 |
+| M8-C08 Ivory | `m8-c08.jpg` | 白色后把 |
+| M8-C09 Carbon | `m8-c09.jpg` | 黑色碳纤后把 |
+
+另 9 张为 `finish-01.jpg` 到 `finish-09.jpg`，作为**饰面参考图**展示，不单独建产品详情页，也不代表独立 SKU。  
+如果其中某张其实是正式型号，请把型号、参数和名称给我，我可以把它升级成独立产品页。
+
 ## 本地预览
 
 最简单：直接双击 `index.html`。
@@ -86,8 +112,13 @@ GitHub Pages 没有网站后台，所以不能像 WordPress 一样在正式网�
 1. 进入 `assets/products/`
 2. 点 **Add file → Upload files**
 3. 上传同名图片覆盖原图（例如 `m8-c01.jpg`）
-4. 图片建议：长宽比接近原图、**1600px 左右宽、白底、300KB 以内**
-5. Commit changes
+4. 产品图现在是 **3:4 竖版、1200 × 1600、白底**；保持这个比例最省事
+5. 图片建议 **300KB 以内**，白底或纯色浅底
+6. Commit changes
+
+- 9 款主产品图：`m8-c01.jpg` 到 `m8-c09.jpg`
+- 9 张更多饰面：`finish-01.jpg` 到 `finish-09.jpg`
+- 首页旗舰区也使用 `m8-c01.jpg`，替换时请注意会同步更新
 
 首页主图：`assets/img/hero-3d-desktop.jpg`（桌面）/ `assets/img/hero-3d-mobile.jpg`（手机）  
 工厂图：`assets/img/factory-building.jpg`、`assembly-line.jpg`、`workshop.jpg`、`shaft-room.jpg`  
@@ -105,13 +136,13 @@ GitHub Pages 没有网站后台，所以不能像 WordPress 一样在正式网�
 
 ## 需要注意 / 上线前确认
 
-这是首版静态站，以下内容是基于 PPT 产品目录生成的**可编辑占位内容**，正式发给客户前请逐项确认：
+以下内容仍需要你确认，正式发给客户前请逐项核对：
 
 - **产品名称与英文文案**：Onyx、Crimson 等是为了区分外观风格起的系列名，不是 PPT 中已有的官方型号，请按你的实际型号命名修改。
 - **参数**：10.5–12.9 mm 杆头、17.5–19.5 oz 重量、3/8 × 10 接牙、21.4 mm 接牙环、渐进/锥形锥度，来自 PPT 产品页；**58 in 标准长度**是常用行业默认值，需你确认。
 - **MOQ、交期、运输、质保**：FAQ 中只写了“需确认”，没有虚构具体天数或政策。若有正式条款，请补充。
 - **品牌英文名**：目前用 `M8nborn`（与 PPT 产品上的标识一致）和 `Shengtian Technology`（胜天科技音译）；如有正式英文名请统一替换。
-- **图片**：首版产品图是从 PPT 中裁切的产品图，作为占位预览使用；建议上线前换成你的实拍图。若要“图片占位框”而不是实拍图，也可以直接删除产品图并按 README 示意替换。
+- **产品图片**：已用 2026-12-06 提供的白底图替换 9 款主图，并增加 9 张 Additional finishes 参考图。图片按颜色/外观对应到现有 9 个系列名，若与实际型号不一致，请告诉我映射关系，我改文件名和页面即可。Additional finishes 目前不是独立 SKU，也没有独立详情页。
 - **WhatsApp**：使用的是 PPT 上的 `+86 188 6555 5579`（与微信同号）。请确认该号码已开通 WhatsApp，否则国外客户点击会提示号码未注册。
 - **联系方式**：邮箱 `olivie.carbon.07@gmail.com` 来自 PPT；没有写工厂地址和具体营业时间，避免信息不实。
 
@@ -141,7 +172,8 @@ GitHub Pages 没有网站后台，所以不能像 WordPress 一样在正式网�
 └── assets/
     ├── css/styles.css
     ├── favicon.svg
-    ├── products/*.jpg
+    ├── products/m8-c01.jpg ... m8-c09.jpg
+    ├── products/finish-01.jpg ... finish-09.jpg
     └── img/*.jpg
 ```
 

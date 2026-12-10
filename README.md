@@ -1,9 +1,10 @@
-# SHENGTIAN // M8 — Carbon Lab 官网
+# SHENGTIAN // M8 — Atelier 官网
 
-纯 HTML + CSS 的静态外贸台球杆网站，当前共 **5 个页面**，无 JavaScript、无后台、无付费依赖。视觉方向为 **Carbon Lab**：黑底、酸性荧光绿、技术网格、等宽数据标签和参数配置器。
+纯 HTML + CSS 的静态外贸台球杆网站，共 **5 个页面**，无 JavaScript、无后台、无付费依赖。
 
-**正式网址：** <https://oliviazhang387.github.io/m8nborn-cues/>  
-**GitHub 仓库：** <https://github.com/oliviazhang387/m8nborn-cues>
+视觉方向：**Atelier（黑 + 象牙白 + 香槟金）**。深色页头、衬线大标题、大量留白、细线分隔，去掉荧光绿、技术网格、参数配置器和过多小字。
+
+**正式网址：** <https://oliviazhang387.github.io/m8nborn-cues/>
 
 ## 当前页面
 
@@ -15,44 +16,34 @@
 | FAQ | `faq.html` |
 | 联系页 | `contact.html` |
 
-> 2026-12-11：TECHNOLOGY 页面及导航入口已按要求删除；原 `technology.html` 只在本地备份，不在线上。首页的技术说明区块保留，CTA 改为联系页。
-
-产品不再拆独立详情页：12 款产品都展示在 `products.html`，每张卡片点击 **Ask about this cue** 进入联系页。后续需要独立详情页可以再补。
+> TECHNOLOGY 页面已于 2026-12-11 删除，导航和页脚入口同步移除；旧文件只在本地备份，不在线上。
 
 ## 当前产品结构
 
-### Series 01 / Playing cues（打杆系列）
+### Series 01 / Playing cues（打杆）
 
-6 款，代码 `PC-01` — `PC-06`，名称暂为 `Playing Cue 01–06`。  
-图片：`assets/products/pc-01.jpg` — `pc-06.jpg`（1200 × 1600）。
+6 款，代码 `PC-01` — `PC-06`，暂名 `Playing Cue 01–06`。  
+图片：`assets/products/pc-01.jpg` — `pc-06.jpg`。
 
-### Series 02 / Break & jump cues（冲跳杆系列）
+### Series 02 / Break & jump cues（冲跳杆）
 
-6 款，代码 `BJ-01` — `BJ-06`，名称暂为 `Break/Jump 01–06`。  
-图片：`assets/products/bj-01.jpg` — `bj-06.jpg`（1200 × 1600）。
+6 款，代码 `BJ-01` — `BJ-06`，暂名 `Break/Jump 01–06`。  
+图片：`assets/products/bj-01.jpg` — `bj-06.jpg`。
 
-冲跳杆参数没有虚构，卡片上先写：
+12 款产品都展示在 `products.html`，没有独立详情页；每张卡片点击 **Inquire** 进入联系页。
 
-```text
-Break / jump · Carbon platform · Built to order
-```
-
-### Additional finishes
-
-`products.html` 底部保留了 9 张饰面参考图（`finish-01.jpg` — `finish-09.jpg`），只作为定制饰面参考，不是独立型号。
-
-> 2026-12-10 已按要求删除原有 9 款 M8 Signature（Onyx / Crimson / Emerald / Azure / Amethyst / Amber / Blush / Ivory / Carbon）及其独立详情页、Sitemap 条目和主图。旧页面备份只在本地 `research/legacy-m8-20261210`，不在线上仓库。
+> 原有 9 款 M8 Signature 已于 2026-12-10 删除，包括卡片、详情页、图片和 Sitemap 条目。旧版只在本地 `research/legacy-m8-*` 备份，不在线上。
 
 ## 首页现在的结构
 
-1. Carbon Lab 主视觉：M8 / CARBON / SYSTEM
-2. 工厂介绍 + 12 款核心型号数据
-3. 参数配置器（纯 CSS）
-4. Series 01 打杆系列介绍
-5. Two series / 产品预览
-6. 碳纤维技术
-7. 工厂实拍
-8. 询盘 CTA
+1. 深色首屏：`Made for the long line.` + 球杆特写
+2. 工厂介绍
+3. **Two series / One standard**：打杆 + 冲跳杆两张系列大图
+4. 工坊工艺
+5. 深色询盘 CTA
+6. 页脚
+
+已移除：参数配置器、技术数据区、荧光绿网格、巨型编号、Additional finishes 画廊。
 
 ## 怎么在 GitHub 网页上修改
 
@@ -73,61 +64,54 @@ Break / jump · Carbon platform · Built to order
 - WhatsApp 号码：`8618865555579`
 - 显示号码：`+86 188 6555 5579`
 - 邮箱：`olivie.carbon.07@gmail.com`
-- 页头品牌：`SHENGTIAN // M8`
 - 打杆卡片：`PC-01` 或 `Playing Cue 01`
 - 冲跳杆卡片：`BJ-01` 或 `Break/Jump 01`
 
 ### 改/加产品卡片
 
-打开 `products.html`，搜索 `id="playing-cues"` 或 `id="break-jump"`。  
-每张卡是一个：
+打开 `products.html`，搜索 `id="playing-cues"` 或 `id="break-jump"`。每张卡是一个：
 
 ```html
-<a class="product-card series-card" href="contact.html">
-  ...
+<a class="atl-card" href="contact.html">
+  <figure class="atl-card-media">
+    <img src="assets/products/pc-01.jpg" ...>
+  </figure>
+  <div class="atl-card-body">
+    <p class="atl-card-meta"><span>PC-01</span><span>Playing</span></p>
+    <h3>Playing Cue 01</h3>
+    <p class="atl-card-finish">Black lacquer / gold geometric inlays</p>
+    <span class="text-link">Inquire →</span>
+  </div>
 </a>
 ```
 
-复制一整段，替换：
-
-- 图片文件名
-- `PC-01` / `BJ-01` 代码
-- 产品名称
-- 饰面描述
-- `product-index` 编号
-
-图片放到 `assets/products/`，建议 **1200 × 1600、3:4、白底、单张 < 300KB**。
+复制整段，替换图片、代码、名称和饰面描述即可。
 
 ### 换图
 
 - 打杆：`assets/products/pc-01.jpg` — `pc-06.jpg`
 - 冲跳杆：`assets/products/bj-01.jpg` — `bj-06.jpg`
-- 饰面参考：`finish-01.jpg` — `finish-09.jpg`
-- 首页主视觉：`assets/img/cover-shengtian-desktop.jpg` / `cover-shengtian-mobile.jpg`
-- 技术页全系列图：`assets/img/tech-range.jpg`
+- 首页系列大图：`assets/img/pc-range.jpg` / `assets/img/bj-range.jpg`
+- 首页首屏：`assets/img/cover-shengtian-desktop.jpg`
+- 工厂/工坊：`assets/img/factory-building.jpg` / `assets/img/workshop.jpg`
 
-替换同名文件即可，不需要改 HTML。
+产品图建议 **1200 × 1600、3:4、白底、单张 < 300KB**。
 
-### 改参数配置器
+### 改颜色和字体
 
-文件：`index.html` 的 `<section class="lab-build" id="build">`。
+主要设计变量在 `assets/css/atelier.css` 顶部：
 
-- 每个可选项是 `radio + label`
-- 右侧 Build Sheet 使用纯 CSS `:has()` 联动
-- 改数值时，要同时改 input/label、`data-tip` / `data-weight` / `data-taper`，以及 `assets/css/carbon-lab.css` 中对应的 `:has()` 选择器
+```css
+--ink: #141210;       /* 深色 */
+--paper: #f4f0e8;     /* 象牙白 */
+--brass: #b79a6e;     /* 香槟金 */
+--muted: #6f685c;     /* 次要文字 */
+--font-serif: "Iowan Old Style", "Baskerville", ...;
+```
 
-如果只改产品参数表、不改配置器，就不用碰 CSS。
+标题用系统自带的高端衬线字体，正文用系统无衬线字体；没有外部字体请求。
 
-### 改颜色
-
-主要颜色在 `assets/css/carbon-lab.css` 顶部的 `.theme-lab`：
-
-- `--lab-bg`：背景黑
-- `--lab-acid`：荧光绿
-- `--lab-ink`：浅色文字
-- `--lab-muted`：次要文字
-
-修改 CSS 后，如果浏览器还用旧样式，把 HTML 头部的 `carbon-lab.css?v=...` 版本号改一下。
+修改 CSS 后，如果浏览器还在用旧样式，把 HTML 头部的 `atelier.css?v=...` 版本号改一下。
 
 ## 上线状态
 
@@ -149,7 +133,7 @@ https://oliviazhang387.github.io/m8nborn-cues/
 ## 内容仍需确认
 
 - 12 款产品的**正式型号名**
-- 12 款产品各自的价格/参数（现在打杆用 M8 平台参数，冲跳杆只写 Built to order）
+- 12 款产品各自的价格/参数
 - 产品图片与型号的对应关系
 - 是否需要给 12 款各做独立详情页
 - WhatsApp `+86 188 6555 5579` 是否已开通（与微信同号）
@@ -169,12 +153,12 @@ https://oliviazhang387.github.io/m8nborn-cues/
 ├── .nojekyll
 ├── README.md
 └── assets/
-    ├── css/styles.css
-    ├── css/carbon-lab.css
+    ├── css/styles.css       # 基础布局
+    ├── css/atelier.css      # Atelier 视觉与首页/产品卡
     ├── favicon.svg
-    ├── fonts/                # 旧版封面字体，当前主题不引用
-    ├── products/             # pc-01..06 / bj-01..06 / finish-01..09
-    └── img/                  # 首页/工厂/细节/分享图
+    ├── fonts/               # 旧版字体，当前未引用
+    ├── products/            # pc-01..06 / bj-01..06
+    └── img/                 # 首屏、系列、工厂、分享图
 ```
 
 ## 说明

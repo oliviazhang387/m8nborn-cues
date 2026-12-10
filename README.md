@@ -113,7 +113,16 @@ https://oliviazhang387.github.io/m8nborn-cues/
 - 卡片代码：`PC-01` 到 `PC-06`；“Playing Cue 01–06”是临时名称，正式型号名可直接改 HTML
 - 这 6 张卡片目前点击进入联系页，没有单独详情页；需要独立详情页可以再补
 - 原有 9 款仍保留在下方 **M8 Signature / Nine finishes**，没有删除
-- 冲跳杆系列（Series 02）等收到图片后再加；页面底部已留“Next release”提示
+- 冲跳杆系列已加入 Series 02（见下一节）
+
+## 冲跳杆系列（2026-12-10 新增）
+
+- COLLECTION 页已加入 **Series 02 / Break & jump cues（冲跳杆系列）**，共 6 款
+- 图片：`assets/products/bj-01.jpg` 到 `bj-06.jpg`，1200 × 1600
+- 卡片代码：`BJ-01` 到 `BJ-06`；“Break/Jump 01–06”是临时名称
+- 这 6 张卡片目前点击进入联系页，没有单独详情页
+- 现在页面顺序：Series 01 打杆 → Series 02 冲跳杆 → M8 Signature 原有九款 → Additional finishes
+- 如果你只想保留两个系列、把原有 M8 Signature 九款收起来或移到单独页面，告诉我
 
 ## 内容仍在占位 / 需确认
 

@@ -6,6 +6,8 @@
 
 **正式网址：** <https://oliviazhang387.github.io/m8nborn-cues/>
 
+顶部导航和细系列栏固定；**首页 / COLLECTION / FACTORY / CONTACT** 四个顶部区域统一使用 `assets/img/cover-shengtian-desktop.jpg` 这张球杆图。FAQ 顶部保持纯深色。
+
 ## 当前页面
 
 | 页面 | 文件 |
@@ -36,7 +38,7 @@
 
 ## 首页现在的结构
 
-1. 深色首屏：`Made for the long line.` + 球杆特写
+1. 深色首屏：`Made for the long line.` + 整幅球杆背景图
 2. 工厂介绍
 3. **Two series / One standard**：打杆 + 冲跳杆两张系列大图
 4. 工坊工艺

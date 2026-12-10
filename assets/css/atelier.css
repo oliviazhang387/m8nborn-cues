@@ -1254,3 +1254,123 @@ body.theme-atelier {
 html {
   scroll-padding-top: calc(var(--header-h) + 60px);
 }
+
+/* Shared Atelier top image — home / collection / factory / contact */
+.theme-atelier .atl-hero {
+  min-height: calc(100svh - var(--header-h) - var(--series-h));
+  padding: 0;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #11100e;
+}
+
+.theme-atelier .atl-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url("../img/cover-shengtian-desktop.jpg");
+  background-size: cover;
+  background-position: center 43%;
+  background-repeat: no-repeat;
+  filter: grayscale(0.92) sepia(0.14) brightness(0.76) contrast(1.04);
+}
+
+.theme-atelier .atl-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    linear-gradient(90deg, rgba(17, 16, 14, 0.97) 0%, rgba(17, 16, 14, 0.82) 43%, rgba(17, 16, 14, 0.28) 100%),
+    linear-gradient(180deg, rgba(17, 16, 14, 0.12) 0%, rgba(17, 16, 14, 0.78) 100%);
+  pointer-events: none;
+}
+
+.theme-atelier .atl-hero .wrap {
+  position: relative;
+  z-index: 2;
+  padding-block: clamp(64px, 8.5vw, 108px);
+}
+
+.theme-atelier .atl-hero-grid {
+  display: block;
+}
+
+.theme-atelier .atl-hero-copy {
+  max-width: 620px;
+}
+
+.theme-atelier .atl-hero-note {
+  max-width: 520px;
+}
+
+.theme-atelier .atl-page-header,
+.theme-atelier .page-header--image {
+  position: relative;
+  isolation: isolate;
+  background: var(--ink);
+}
+
+.theme-atelier .atl-page-header::before,
+.theme-atelier .page-header--image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image:
+    linear-gradient(90deg, rgba(17, 16, 14, 0.97) 0%, rgba(17, 16, 14, 0.82) 45%, rgba(17, 16, 14, 0.36) 100%),
+    url("../img/cover-shengtian-desktop.jpg");
+  background-size: cover;
+  background-position: center 43%;
+  background-repeat: no-repeat;
+  filter: grayscale(0.9) sepia(0.12) brightness(0.78);
+  pointer-events: none;
+}
+
+.theme-atelier .atl-page-header .wrap,
+.theme-atelier .page-header--image .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.theme-atelier .page-header--image .page-header-side p {
+  color: rgba(244, 240, 232, 0.62);
+}
+
+.theme-atelier .page-header--image .page-header-side .text-link {
+  color: var(--paper);
+  border-bottom-color: rgba(244, 240, 232, 0.5);
+}
+
+.theme-atelier .page-header--image .page-header-side .text-link:hover {
+  color: var(--brass);
+  border-bottom-color: var(--brass);
+}
+
+@media (max-width: 700px) {
+  .theme-atelier .atl-hero {
+    min-height: min(720px, calc(100svh - var(--header-h) - var(--series-h)));
+  }
+
+  .theme-atelier .atl-hero::after {
+    background:
+      linear-gradient(180deg, rgba(17, 16, 14, 0.78) 0%, rgba(17, 16, 14, 0.84) 50%, rgba(17, 16, 14, 0.97) 100%),
+      linear-gradient(90deg, rgba(17, 16, 14, 0.55), rgba(17, 16, 14, 0.3));
+  }
+
+  .theme-atelier .atl-hero::before {
+    background-position: center 44%;
+    filter: grayscale(0.92) sepia(0.14) brightness(0.7) contrast(1.04);
+  }
+
+  .theme-atelier .atl-page-header::before,
+  .theme-atelier .page-header--image::before {
+    background-image:
+      linear-gradient(180deg, rgba(17, 16, 14, 0.9) 0%, rgba(17, 16, 14, 0.84) 56%, rgba(17, 16, 14, 0.96) 100%),
+      url("../img/cover-shengtian-desktop.jpg");
+    background-position: center 46%;
+    filter: grayscale(0.92) sepia(0.12) brightness(0.72);
+  }
+}

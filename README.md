@@ -106,6 +106,15 @@ https://oliviazhang387.github.io/m8nborn-cues/
 
 不要删除仓库、改成 Private 或随意修改仓库名，否则正式网址会失效或变化。
 
+## 打杆系列（2026-12-10 新增）
+
+- COLLECTION 页最前面新增 **Series 01 / Playing cues（打杆系列）**，共 6 款
+- 图片：`assets/products/pc-01.jpg` 到 `pc-06.jpg`，1200 × 1600
+- 卡片代码：`PC-01` 到 `PC-06`；“Playing Cue 01–06”是临时名称，正式型号名可直接改 HTML
+- 这 6 张卡片目前点击进入联系页，没有单独详情页；需要独立详情页可以再补
+- 原有 9 款仍保留在下方 **M8 Signature / Nine finishes**，没有删除
+- 冲跳杆系列（Series 02）等收到图片后再加；页面底部已留“Next release”提示
+
 ## 内容仍在占位 / 需确认
 
 - **产品名称和文案**：Onyx、Crimson 等是按外观区分的系列名，需按你的正式型号核对

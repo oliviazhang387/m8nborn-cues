@@ -1831,3 +1831,21 @@
     transition: none;
   }
 }
+
+/* Technology page — full M8 range image */
+.theme-lab .split-figure--range img {
+  aspect-ratio: 1800 / 1122;
+  object-fit: contain;
+  background: #f7f6f2;
+  filter: none;
+  outline: 1px solid var(--lab-line);
+}
+
+.theme-lab .split-figure--range {
+  align-self: center;
+}
+
+/* Keep the technology range image unobstructed on desktop */
+body.page-technology .wa-float {
+  display: none;
+}

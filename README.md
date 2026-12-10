@@ -46,6 +46,28 @@
 另 9 张为 `finish-01.jpg` 到 `finish-09.jpg`，作为**饰面参考图**展示，不单独建产品详情页，也不代表独立 SKU。  
 如果其中某张其实是正式型号，请把型号、参数和名称给我，我可以把它升级成独立产品页。
 
+## 2026-12-10 首页封面
+
+首页换成了参考图片气质重新设计的 SHENGTIAN 封面：
+
+- 借鉴的是**构图、字号层级、品牌签名式标题、底部标语**，不是直接使用参考图里的照片、球杆、名人签名或 Hall of Fame 戒指
+- 主视觉使用你提供的 3D 球杆图，并合成了深蓝/虹彩质感背景
+- 标题：**Shengtian**（自托管 Great Vibes 字体，SIL OFL 授权）
+- 副标题：`M8NBORN / CARBON CUE SYSTEMS`
+- 底部标语：`THE CRAFT CONTINUES.`
+- 首页隐藏了悬浮 WhatsApp 按钮，避免挡住封面标语
+- 社交分享图 `assets/img/og-cover.jpg` 也同步换成这套封面
+
+文件：
+
+- 桌面封面：`assets/img/cover-shengtian-desktop.jpg`
+- 手机封面：`assets/img/cover-shengtian-mobile.jpg`
+- 字体：`assets/fonts/great-vibes.woff2`
+- 字体授权：`assets/fonts/OFL.txt`
+
+页头品牌已改为 **`Shengtian`**，不再显示 `M8nborn`；`M8nborn` 仍作为产品系列名出现在页脚、封面副标题和产品文案中。  
+如果要把页脚和全部 SEO 标题也统一成 `SHENGTIAN`，可以继续统一替换。
+
 ## 本地预览
 
 最简单：直接双击 `index.html`。
@@ -120,10 +142,10 @@ GitHub Pages 没有网站后台，所以不能像 WordPress 一样在正式网�
 - 9 张更多饰面：`finish-01.jpg` 到 `finish-09.jpg`
 - 首页旗舰区也使用 `m8-c01.jpg`，替换时请注意会同步更新
 
-首页主图：`assets/img/hero-3d-desktop.jpg`（桌面）/ `assets/img/hero-3d-mobile.jpg`（手机）  
+首页封面：`assets/img/cover-shengtian-desktop.jpg`（桌面）/ `assets/img/cover-shengtian-mobile.jpg`（手机）  
 工厂图：`assets/img/factory-building.jpg`、`assembly-line.jpg`、`workshop.jpg`、`shaft-room.jpg`  
 细节图：`assets/img/carbon-detail.jpg`、`joint-detail.jpg`
-旧版首页图：`assets/img/hero-cues.jpg`（已不再被首页引用，可保留作备份）
+旧版首页图：`assets/img/hero-cues.jpg`、`hero-3d-desktop.jpg`、`hero-3d-mobile.jpg`（已不再被首页引用，可保留作备份）
 
 ### 改 WhatsApp / 邮箱 / 微信
 
@@ -171,6 +193,8 @@ GitHub Pages 没有网站后台，所以不能像 WordPress 一样在正式网�
 ├── README.md
 └── assets/
     ├── css/styles.css
+    ├── fonts/great-vibes.woff2
+    ├── fonts/OFL.txt
     ├── favicon.svg
     ├── products/m8-c01.jpg ... m8-c09.jpg
     ├── products/finish-01.jpg ... finish-09.jpg

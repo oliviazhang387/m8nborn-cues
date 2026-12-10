@@ -1254,3 +1254,59 @@ body.theme-atelier {
 html {
   scroll-padding-top: calc(var(--header-h) + 60px);
 }
+
+/* Shared top image — Collection / Factory / Contact */
+.theme-atelier .atl-page-header,
+.theme-atelier .page-header--image {
+  position: relative;
+  isolation: isolate;
+  background: var(--ink);
+}
+
+.theme-atelier .atl-page-header::before,
+.theme-atelier .page-header--image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image:
+    linear-gradient(90deg, rgba(17, 16, 14, 0.97) 0%, rgba(17, 16, 14, 0.82) 45%, rgba(17, 16, 14, 0.36) 100%),
+    url("../img/cover-shengtian-desktop.jpg");
+  background-size: cover;
+  background-position: center 43%;
+  background-repeat: no-repeat;
+  filter: grayscale(0.9) sepia(0.12) brightness(0.78);
+  pointer-events: none;
+}
+
+.theme-atelier .atl-page-header .wrap,
+.theme-atelier .page-header--image .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 700px) {
+  .theme-atelier .atl-page-header::before,
+  .theme-atelier .page-header--image::before {
+    background-image:
+      linear-gradient(180deg, rgba(17, 16, 14, 0.9) 0%, rgba(17, 16, 14, 0.84) 56%, rgba(17, 16, 14, 0.96) 100%),
+      url("../img/cover-shengtian-desktop.jpg");
+    background-position: center 46%;
+    filter: grayscale(0.92) sepia(0.12) brightness(0.72);
+  }
+}
+
+/* Readable side links over the shared top image */
+.theme-atelier .page-header--image .page-header-side p {
+  color: rgba(244, 240, 232, 0.62);
+}
+
+.theme-atelier .page-header--image .page-header-side .text-link {
+  color: var(--paper);
+  border-bottom-color: rgba(244, 240, 232, 0.5);
+}
+
+.theme-atelier .page-header--image .page-header-side .text-link:hover {
+  color: var(--brass);
+  border-bottom-color: var(--brass);
+}

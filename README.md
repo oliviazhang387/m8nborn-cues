@@ -1,6 +1,6 @@
 # SHENGTIAN // M8 — Carbon Lab 官网
 
-纯 HTML + CSS 的静态外贸台球杆网站，当前共 **6 个页面**，无 JavaScript、无后台、无付费依赖。视觉方向为 **Carbon Lab**：黑底、酸性荧光绿、技术网格、等宽数据标签和参数配置器。
+纯 HTML + CSS 的静态外贸台球杆网站，当前共 **5 个页面**，无 JavaScript、无后台、无付费依赖。视觉方向为 **Carbon Lab**：黑底、酸性荧光绿、技术网格、等宽数据标签和参数配置器。
 
 **正式网址：** <https://oliviazhang387.github.io/m8nborn-cues/>  
 **GitHub 仓库：** <https://github.com/oliviazhang387/m8nborn-cues>
@@ -11,10 +11,11 @@
 |---|---|
 | 首页 | `index.html` |
 | COLLECTION 产品总览 | `products.html` |
-| 碳纤维技术 | `technology.html` |
 | 工厂介绍 | `about.html` |
 | FAQ | `faq.html` |
 | 联系页 | `contact.html` |
+
+> 2026-12-11：TECHNOLOGY 页面及导航入口已按要求删除；原 `technology.html` 只在本地备份，不在线上。首页的技术说明区块保留，CTA 改为联系页。
 
 产品不再拆独立详情页：12 款产品都展示在 `products.html`，每张卡片点击 **Ask about this cue** 进入联系页。后续需要独立详情页可以再补。
 
@@ -160,7 +161,6 @@ https://oliviazhang387.github.io/m8nborn-cues/
 .
 ├── index.html
 ├── products.html
-├── technology.html
 ├── about.html
 ├── faq.html
 ├── contact.html

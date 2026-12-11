@@ -30,8 +30,8 @@
 
 ### 01 / Playing cues（打杆）
 
-**13 款**，代码 `PC-01` — `PC-13`，暂名 `Playing Cue 01–13`。  
-图片：`assets/products/pc-01.jpg` — `pc-13.jpg`，按提供的图片顺序排列。
+**12 款**，代码 `PC-01` — `PC-12`，暂名 `Playing Cue 01–12`。  
+图片：`assets/products/pc-01.jpg` — `pc-12.jpg`，按顺序排列；原第三款重复图已删除并重新编号。
 
 ### 02 / Break & jump cues（冲跳杆）
 
@@ -58,12 +58,12 @@
 
 COLLECTION 页最后是 **The M8 family** 全系列图，使用 `assets/img/tech-range.jpg`。
 
-共 **21 款成品**：13 款打杆 + 8 款冲跳杆；前支和加长把为分类展示。没有独立产品详情页，产品卡片的 **Inquire** 进入 CONTACT。
+共 **20 款成品**：12 款打杆 + 8 款冲跳杆；前支和加长把为分类展示。没有独立产品详情页，产品卡片的 **Inquire** 进入 CONTACT。
 
 ## COLLECTION 页面结构
 
 1. 顶部整幅球杆背景 + `Four categories. One standard.`
-2. Series 01 / Playing cues：13 张产品卡
+2. Series 01 / Playing cues：12 张产品卡
 3. Series 02 / Break & jump：8 张产品卡
 4. Series 03 + 04：Shafts & extensions，前支 4 图 + 全碳加长把 2 图
 5. Full range：The M8 family
@@ -94,7 +94,7 @@ COLLECTION 页最后是 **The M8 family** 全系列图，使用 `assets/img/tech
 
 ## 待确认
 
-- 13 款打杆、8 款冲跳杆的正式型号名
+- 12 款打杆、8 款冲跳杆的正式型号名
 - 各款价格 / 参数
 - 前支、加长把的具体型号与规格
 - 新的全系列图（如有）

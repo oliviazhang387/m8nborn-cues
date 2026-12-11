@@ -34,17 +34,28 @@
 
 ### Series 03 / Front shafts（前支）
 
-前支分类卡，使用 `assets/img/carbon-detail.jpg` 作为分类图片；具体 Tip / Taper / Length 按订单确认。
+和加长把放在同一个 **Shafts & extensions** 区块里。  
+4 张前支分类图（碳纤 / 木纤）：
 
-### Series 04 / Extensions（加长把）
+- `assets/img/shaft-carbon-lineup.jpg`
+- `assets/img/shaft-wood-trio.jpg`
+- `assets/img/shaft-carbon-four.jpg`
+- `assets/img/shaft-wood-detail.jpg`
 
-加长把分类卡，深色文字卡；长度和配合按订单确认。具体产品图收到后再替换。
+### Series 04 / Extensions（加长把 / 全碳）
+
+**Full carbon extensions**，全部使用全碳加长把图片：
+
+- `assets/img/extension-carbon-eight.jpg`
+- `assets/img/extension-carbon-circle.jpg`
+
+前支和加长把合并在同一区块展示，首页两张分类卡也换成对应实拍图。
 
 ### Full range（全系列）
 
 COLLECTION 页最后新增 **The M8 family** 全系列图，使用 `assets/img/tech-range.jpg`；收到新的全系列图后直接替换同名文件即可。
 
-13 款打杆 + 8 款冲跳杆 = 21 款成品都展示在 `products.html`，没有独立详情页；每张卡片点击 **Inquire** 进入联系页。前支和加长把目前是分类入口，具体型号和图片可继续补。
+13 款打杆 + 8 款冲跳杆 = 21 款成品都展示在 `products.html`，没有独立详情页；每张卡片点击 **Inquire** 进入联系页。前支和加长把目前在 COLLECTION 底部合并为一个 **Shafts & extensions** 区块，并已换成实拍分类图。
 
 > 原有 9 款 M8 Signature 已于 2026-12-10 删除，包括卡片、详情页、图片和 Sitemap 条目。旧版只在本地 `research/legacy-m8-*` 备份，不在线上。
 
@@ -52,7 +63,7 @@ COLLECTION 页最后新增 **The M8 family** 全系列图，使用 `assets/img/t
 
 1. 深色首屏：`Made for the long line.` + 整幅球杆背景图
 2. 工厂介绍
-3. **Four categories / One standard**：打杆、冲跳杆、前支、加长把四张分类卡
+3. **Four categories / One standard**：打杆、冲跳杆、前支、全碳加长把四张分类卡
 4. 工坊工艺
 5. 深色询盘 CTA
 6. 页脚

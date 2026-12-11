@@ -1618,3 +1618,104 @@ html {
     letter-spacing: 0.04em;
   }
 }
+
+/* Front shafts and full-carbon extensions */
+.atl-shaft-groups {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(34px, 5vw, 58px);
+  margin-bottom: clamp(54px, 7vw, 84px);
+}
+
+.atl-shaft-group + .atl-shaft-group {
+  padding-top: clamp(28px, 4vw, 44px);
+  border-top: 1px solid var(--line);
+}
+
+.atl-shaft-group-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: 28px;
+  align-items: end;
+  margin-bottom: clamp(16px, 2.4vw, 24px);
+}
+
+.atl-shaft-group-head h3 {
+  margin-top: 9px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 2.8vw, 2.7rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+.atl-shaft-group-head > p {
+  max-width: 42ch;
+  justify-self: end;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.atl-shaft-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+}
+
+.atl-shaft-card {
+  margin: 0;
+  padding: clamp(8px, 1.2vw, 14px);
+  background: var(--white);
+  border: 1px solid var(--line);
+}
+
+.atl-shaft-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #fff;
+}
+
+.atl-shaft-card figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 9px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 7.5px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.atl-shaft-card figcaption span:first-child {
+  color: var(--ink);
+}
+
+.atl-shaft-group-foot {
+  margin-top: 13px;
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  .atl-shaft-group-head {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .atl-shaft-group-head > p {
+    justify-self: start;
+  }
+
+  .atl-shaft-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .atl-shaft-group-foot {
+    text-align: left;
+  }
+}

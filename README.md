@@ -29,8 +29,8 @@
 
 ### Series 02 / Break & jump cues（冲跳杆）
 
-6 款，代码 `BJ-01` — `BJ-06`，暂名 `Break/Jump 01–06`。  
-图片：`assets/products/bj-01.jpg` — `bj-06.jpg`。
+8 款，代码 `BJ-01` — `BJ-08`，暂名 `Break/Jump 01–08`。  
+图片：`assets/products/bj-01.jpg` — `bj-08.jpg`。
 
 ### Series 03 / Front shafts（前支）
 
@@ -44,7 +44,7 @@
 
 COLLECTION 页最后新增 **The M8 family** 全系列图，使用 `assets/img/tech-range.jpg`；收到新的全系列图后直接替换同名文件即可。
 
-13 款打杆 + 6 款冲跳杆 = 19 款成品都展示在 `products.html`，没有独立详情页；每张卡片点击 **Inquire** 进入联系页。前支和加长把目前是分类入口，具体型号和图片可继续补。
+13 款打杆 + 8 款冲跳杆 = 21 款成品都展示在 `products.html`，没有独立详情页；每张卡片点击 **Inquire** 进入联系页。前支和加长把目前是分类入口，具体型号和图片可继续补。
 
 > 原有 9 款 M8 Signature 已于 2026-12-10 删除，包括卡片、详情页、图片和 Sitemap 条目。旧版只在本地 `research/legacy-m8-*` 备份，不在线上。
 
@@ -79,7 +79,7 @@ COLLECTION 页最后新增 **The M8 family** 全系列图，使用 `assets/img/t
 - 显示号码：`+86 188 6555 5579`
 - 邮箱：`olivie.carbon.07@gmail.com`
 - 打杆卡片：`PC-01` 或 `Playing Cue 01`（到 PC-13）
-- 冲跳杆卡片：`BJ-01` 或 `Break/Jump 01`
+- 冲跳杆卡片：`BJ-01` 或 `Break/Jump 01`（到 BJ-08）
 
 ### 改/加产品卡片
 

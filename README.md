@@ -24,15 +24,27 @@
 
 ### Series 01 / Playing cues（打杆）
 
-6 款，代码 `PC-01` — `PC-06`，暂名 `Playing Cue 01–06`。  
-图片：`assets/products/pc-01.jpg` — `pc-06.jpg`。
+13 款，代码 `PC-01` — `PC-13`，暂名 `Playing Cue 01–13`。  
+图片：`assets/products/pc-01.jpg` — `pc-13.jpg`，按你提供的图片顺序排列。
 
 ### Series 02 / Break & jump cues（冲跳杆）
 
 6 款，代码 `BJ-01` — `BJ-06`，暂名 `Break/Jump 01–06`。  
 图片：`assets/products/bj-01.jpg` — `bj-06.jpg`。
 
-12 款产品都展示在 `products.html`，没有独立详情页；每张卡片点击 **Inquire** 进入联系页。
+### Series 03 / Front shafts（前支）
+
+前支分类卡，使用 `assets/img/carbon-detail.jpg` 作为分类图片；具体 Tip / Taper / Length 按订单确认。
+
+### Series 04 / Extensions（加长把）
+
+加长把分类卡，深色文字卡；长度和配合按订单确认。具体产品图收到后再替换。
+
+### Full range（全系列）
+
+COLLECTION 页最后新增 **The M8 family** 全系列图，使用 `assets/img/tech-range.jpg`；收到新的全系列图后直接替换同名文件即可。
+
+13 款打杆 + 6 款冲跳杆 = 19 款成品都展示在 `products.html`，没有独立详情页；每张卡片点击 **Inquire** 进入联系页。前支和加长把目前是分类入口，具体型号和图片可继续补。
 
 > 原有 9 款 M8 Signature 已于 2026-12-10 删除，包括卡片、详情页、图片和 Sitemap 条目。旧版只在本地 `research/legacy-m8-*` 备份，不在线上。
 
@@ -40,7 +52,7 @@
 
 1. 深色首屏：`Made for the long line.` + 整幅球杆背景图
 2. 工厂介绍
-3. **Two series / One standard**：打杆 + 冲跳杆两张系列大图
+3. **Four categories / One standard**：打杆、冲跳杆、前支、加长把四张分类卡
 4. 工坊工艺
 5. 深色询盘 CTA
 6. 页脚
@@ -66,7 +78,7 @@
 - WhatsApp 号码：`8618865555579`
 - 显示号码：`+86 188 6555 5579`
 - 邮箱：`olivie.carbon.07@gmail.com`
-- 打杆卡片：`PC-01` 或 `Playing Cue 01`
+- 打杆卡片：`PC-01` 或 `Playing Cue 01`（到 PC-13）
 - 冲跳杆卡片：`BJ-01` 或 `Break/Jump 01`
 
 ### 改/加产品卡片
@@ -91,7 +103,7 @@
 
 ### 换图
 
-- 打杆：`assets/products/pc-01.jpg` — `pc-06.jpg`
+- 打杆：`assets/products/pc-01.jpg` — `pc-13.jpg`
 - 冲跳杆：`assets/products/bj-01.jpg` — `bj-06.jpg`
 - 首页系列大图：`assets/img/pc-range.jpg` / `assets/img/bj-range.jpg`
 - 首页首屏：`assets/img/cover-shengtian-desktop.jpg`

@@ -1818,3 +1818,55 @@ html {
       url("../img/black-series-background.jpg?v=20261213a") center / cover no-repeat;
   }
 }
+
+/* Black title background video */
+.atl-series-head.black-series-head {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--paper);
+}
+
+.black-series-video {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.black-series-video-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(244, 240, 232, 0.90) 0%, rgba(244, 240, 232, 0.68) 52%, rgba(244, 240, 232, 0.34) 100%);
+  pointer-events: none;
+}
+
+.atl-series-head.black-series-head > div,
+.atl-series-head.black-series-head > p {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 760px) {
+  .black-series-video-veil {
+    background:
+      linear-gradient(180deg, rgba(244, 240, 232, 0.92) 0%, rgba(244, 240, 232, 0.68) 58%, rgba(244, 240, 232, 0.42) 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .black-series-video {
+    display: none;
+  }
+
+  .atl-series-head.black-series-head {
+    background:
+      linear-gradient(90deg, rgba(244, 240, 232, 0.86) 0%, rgba(244, 240, 232, 0.68) 52%, rgba(244, 240, 232, 0.34) 100%),
+      url("../img/black-series-background.jpg?v=20261213a") center / cover no-repeat;
+  }
+}

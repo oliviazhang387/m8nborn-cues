@@ -105,3 +105,10 @@ COLLECTION 页最后是 **The M8 family** 全系列图，使用 `assets/img/tech
 
 本目录是网站根目录；GitHub Pages 从 `main` 分支根目录发布。  
 `products.html` 只是旧地址跳转，正式首页是 `index.html`。
+
+## COLLECTION 顶部 Banner
+
+- 桌面：`assets/img/collection-banner-desktop.jpg`
+- 手机：`assets/img/collection-banner-mobile.jpg`
+- 原图中心圆形 Logo 区的拼写错误已清理，替换为 SHENGTIAN / M8 品牌圆章；手机端使用独立竖版构图。
+- 说明：这一版只改 4 页线上站的 COLLECTION 顶部，25 页改版草稿仍暂停，未发布。

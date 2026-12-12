@@ -1784,3 +1784,37 @@ html {
       url("../img/colour-series-background.jpg?v=20261212f") center / cover no-repeat;
   }
 }
+
+/* Black playing cues — ink background on the heading only */
+.atl-series-head.black-series-head {
+  margin-top: 0;
+  padding: clamp(24px, 3.5vw, 44px);
+  border: 0;
+  background:
+    linear-gradient(90deg, rgba(244, 240, 232, 0.86) 0%, rgba(244, 240, 232, 0.68) 52%, rgba(244, 240, 232, 0.34) 100%),
+    url("../img/black-series-background.jpg?v=20261213a") center / cover no-repeat;
+}
+
+.theme-atelier .black-series-head .eyebrow {
+  color: var(--brass);
+}
+
+.theme-atelier .black-series-head h2 {
+  color: var(--ink);
+}
+
+.theme-atelier .black-series-head > p {
+  color: rgba(32, 27, 22, 0.82);
+  padding: 10px 12px;
+  border: 1px solid rgba(17, 17, 16, 0.10);
+  background: rgba(244, 240, 232, 0.68);
+}
+
+@media (max-width: 760px) {
+  .atl-series-head.black-series-head {
+    padding: 22px;
+    background:
+      linear-gradient(180deg, rgba(244, 240, 232, 0.90) 0%, rgba(244, 240, 232, 0.66) 58%, rgba(244, 240, 232, 0.42) 100%),
+      url("../img/black-series-background.jpg?v=20261213a") center / cover no-repeat;
+  }
+}

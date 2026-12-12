@@ -1748,3 +1748,39 @@ html {
   white-space: nowrap !important;
   border: 0 !important;
 }
+
+/* Colour playing cues — image-backed heading only */
+.atl-series-head.colour-series-head {
+  margin-top: 0;
+  padding: clamp(24px, 3.5vw, 44px);
+  border: 0;
+  background:
+    linear-gradient(90deg, rgba(8, 7, 6, 0.82) 0%, rgba(8, 7, 6, 0.52) 52%, rgba(8, 7, 6, 0.18) 100%),
+    url("../img/colour-series-background.jpg?v=20261212f") center / cover no-repeat;
+}
+
+.theme-atelier .colour-series-head .eyebrow {
+  color: var(--brass);
+}
+
+.theme-atelier .colour-series-head h2,
+.theme-atelier .colour-series-head h2 em {
+  color: var(--paper);
+}
+
+.theme-atelier .colour-series-head > p {
+  color: rgba(244, 240, 232, 0.92);
+  padding: 10px 12px;
+  border: 1px solid rgba(244, 240, 232, 0.16);
+  background: rgba(8, 7, 6, 0.38);
+  text-shadow: 0 1px 12px rgba(8, 7, 6, 0.55);
+}
+
+@media (max-width: 760px) {
+  .atl-series-head.colour-series-head {
+    padding: 22px;
+    background:
+      linear-gradient(180deg, rgba(8, 7, 6, 0.78) 0%, rgba(8, 7, 6, 0.40) 58%, rgba(8, 7, 6, 0.26) 100%),
+      url("../img/colour-series-background.jpg?v=20261212f") center / cover no-repeat;
+  }
+}

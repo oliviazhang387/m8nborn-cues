@@ -35,8 +35,8 @@
 
 ### 02 / Break & jump cues（冲跳杆）
 
-**8 款**，代码 `BJ-01` — `BJ-08`，暂名 `Break/Jump 01–08`。  
-图片：`assets/products/bj-01.jpg` — `bj-08.jpg`。
+**10 款**，代码 `BJ-01` — `BJ-10`，暂名 `Break/Jump 01–10`。  
+图片：`assets/products/bj-01.jpg` — `bj-10.jpg`。
 
 ### 03 / 04 — Shafts & extensions
 
@@ -58,7 +58,7 @@
 
 COLLECTION 页最后是 **The M8 family** 全系列图，使用 `assets/img/tech-range.jpg`。
 
-共 **29 款成品**：21 款打杆 + 8 款冲跳杆；前支和加长把为分类展示。没有独立产品详情页，产品卡片的 **Inquire** 进入 CONTACT。
+共 **31 款成品**：21 款打杆 + 10 款冲跳杆；前支和加长把为分类展示。没有独立产品详情页，产品卡片的 **Inquire** 进入 CONTACT。
 
 ## COLLECTION 页面结构
 
@@ -95,7 +95,7 @@ COLLECTION 页最后是 **The M8 family** 全系列图，使用 `assets/img/tech
 
 ## 待确认
 
-- 21 款打杆（7 黑 + 14 彩）、8 款冲跳杆的正式型号名
+- 21 款打杆（7 黑 + 14 彩）、10 款冲跳杆的正式型号名
 - 各款价格 / 参数
 - 前支、加长把的具体型号与规格
 - 新的全系列图（如有）
@@ -112,4 +112,3 @@ COLLECTION 页最后是 **The M8 family** 全系列图，使用 `assets/img/tech
 - 桌面：`assets/img/collection-banner-desktop.jpg`
 - 手机：`assets/img/collection-banner-mobile.jpg`
 - 原图中心圆形 Logo 区的拼写错误已清理，替换为 SHENGTIAN / M8 品牌圆章；手机端使用独立竖版构图。
-- 说明：这一版只改 4 页线上站的 COLLECTION 顶部，25 页改版草稿仍暂停，未发布。

@@ -2539,3 +2539,16 @@ body.page-collection {
     text-align: left;
   }
 }
+
+/* New break & jump background: keep the upper part of the frame */
+.break-jump-series-video {
+  object-position: center top;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atl-series-head.break-jump-series-head {
+    background:
+      linear-gradient(90deg, rgba(8, 7, 6, 0.84) 0%, rgba(8, 7, 6, 0.54) 52%, rgba(8, 7, 6, 0.18) 100%),
+      url("../img/break-jump-poster.jpg?v=20261214a") center top / cover no-repeat;
+  }
+}

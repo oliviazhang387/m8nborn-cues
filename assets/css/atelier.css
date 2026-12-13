@@ -2255,3 +2255,24 @@ body.page-collection {
   border-top-color: rgba(244, 240, 232, 0.18);
   color: rgba(244, 240, 232, 0.48);
 }
+
+/* Further increase the five series title bands by 25% from the current height */
+.atl-series-head.black-series-head,
+.atl-series-head.colour-series-head,
+.atl-series-head.break-jump-series-head,
+.atl-series-head.shafts-series-head,
+.atl-series-head.trekking-series-head {
+  padding-block: clamp(36px, 5.25vw, 66px);
+  padding-inline: clamp(24px, 3.5vw, 44px);
+}
+
+@media (max-width: 760px) {
+  .atl-series-head.black-series-head,
+  .atl-series-head.colour-series-head,
+  .atl-series-head.break-jump-series-head,
+  .atl-series-head.shafts-series-head,
+  .atl-series-head.trekking-series-head {
+    padding-block: 33px;
+    padding-inline: 22px;
+  }
+}

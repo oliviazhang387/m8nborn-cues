@@ -2518,3 +2518,24 @@ body.page-collection {
       url("../img/trekking-series-poster.jpg?v=20261213q") center top / cover no-repeat;
   }
 }
+
+/* Black series: Shadow Flow title with slogan */
+.theme-atelier .black-series-head > p.black-slogan {
+  max-width: 34ch;
+  justify-self: end;
+  align-self: end;
+  color: rgba(244, 240, 232, 0.90);
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: right;
+  padding: 12px 14px;
+  border: 1px solid rgba(244, 240, 232, 0.18);
+  background: rgba(7, 10, 16, 0.46);
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-series-head > p.black-slogan {
+    justify-self: start;
+    text-align: left;
+  }
+}

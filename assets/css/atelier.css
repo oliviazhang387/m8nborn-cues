@@ -2159,3 +2159,99 @@ html {
     padding-inline: 22px;
   }
 }
+
+/* COLLECTION page: pure black page background, title bands untouched */
+body.page-collection {
+  background: #000 url("../img/pure-black-bg.jpg?v=20261213g") center / cover no-repeat;
+}
+
+.page-collection .section--paper,
+.page-collection .section--white,
+.page-collection .atl-collection,
+.page-collection .atl-family {
+  background: transparent;
+}
+
+/* Non-title copy on the black page */
+.page-collection .atl-shaft-group-head .eyebrow {
+  color: var(--brass);
+}
+
+.page-collection .atl-shaft-group-head h3 {
+  color: var(--paper);
+}
+
+.page-collection .atl-shaft-group-head > p {
+  color: rgba(244, 240, 232, 0.66);
+}
+
+.page-collection .atl-card-body h3 {
+  color: var(--paper);
+}
+
+.page-collection .atl-card-finish {
+  color: rgba(244, 240, 232, 0.58);
+}
+
+.page-collection .atl-card-meta {
+  color: rgba(244, 240, 232, 0.46);
+}
+
+.page-collection .atl-card .text-link,
+.page-collection .atl-shaft-group-foot .text-link,
+.page-collection .atl-collection-note .text-link,
+.page-collection .atl-family-foot .text-link {
+  color: var(--paper);
+}
+
+.page-collection .atl-card-media {
+  border-color: rgba(244, 240, 232, 0.18);
+}
+
+.page-collection .atl-card-body .text-link,
+.page-collection .atl-collection-note .text-link,
+.page-collection .atl-family-foot .text-link {
+  border-color: rgba(244, 240, 232, 0.35);
+}
+
+.page-collection .atl-collection-note {
+  border-top-color: rgba(244, 240, 232, 0.18);
+}
+
+.page-collection .atl-collection-note p {
+  color: rgba(244, 240, 232, 0.66);
+}
+
+.page-collection .atl-shaft-group + .atl-shaft-group {
+  border-top-color: rgba(244, 240, 232, 0.18);
+}
+
+.page-collection .atl-shaft-group-head,
+.page-collection .atl-shaft-group-foot {
+  border-color: rgba(244, 240, 232, 0.18);
+}
+
+.page-collection .atl-shaft-card {
+  border-color: rgba(244, 240, 232, 0.20);
+}
+
+.page-collection .atl-family {
+  border-top-color: rgba(244, 240, 232, 0.18);
+}
+
+.page-collection .atl-family-head .eyebrow {
+  color: var(--brass);
+}
+
+.page-collection .atl-family-head h2 {
+  color: var(--paper);
+}
+
+.page-collection .atl-family-head > p {
+  color: rgba(244, 240, 232, 0.66);
+}
+
+.page-collection .atl-family-foot {
+  border-top-color: rgba(244, 240, 232, 0.18);
+  color: rgba(244, 240, 232, 0.48);
+}

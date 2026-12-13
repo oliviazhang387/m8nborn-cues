@@ -2344,3 +2344,24 @@ body.page-collection {
     padding-inline: 68.992px;
   }
 }
+
+/* Curved lower line inside the cover badge, drawn as SVG to sit on the inner ring */
+.collection-banner { position: relative; }
+.badge-bottom-arc {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.badge-bottom-arc text {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.0px;
+  fill: #f4ead7;
+}
+@media (max-width: 760px) {
+  .badge-bottom-arc { display: none; }
+}

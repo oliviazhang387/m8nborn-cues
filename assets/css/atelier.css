@@ -2386,3 +2386,47 @@ body.page-collection {
     padding-inline: 48.2944px;
   }
 }
+
+/* Black series theme and slogan copy */
+.theme-atelier .black-theme-copy {
+  max-width: 34ch;
+  justify-self: end;
+  align-self: end;
+  padding: 13px 15px;
+  border: 1px solid rgba(20, 30, 48, 0.14);
+  background: rgba(250, 247, 240, 0.58);
+  text-align: right;
+}
+
+.theme-atelier .black-theme-copy .theme-label {
+  margin: 0;
+  color: var(--muted);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.theme-atelier .black-theme-copy .theme-name {
+  margin: 2px 0 10px;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(20px, 2vw, 25px);
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.theme-atelier .black-theme-copy .theme-slogan {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-theme-copy {
+    justify-self: start;
+    text-align: left;
+  }
+}

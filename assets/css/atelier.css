@@ -2473,3 +2473,48 @@ body.page-collection {
       url("../img/black-series-background.jpg?v=20261213p") center / cover no-repeat;
   }
 }
+
+/* New trekking background: keep the upper part of the frame */
+.trekking-series-video {
+  object-position: center top;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atl-series-head.trekking-series-head {
+    background:
+      linear-gradient(90deg, rgba(8, 7, 6, 0.84) 0%, rgba(8, 7, 6, 0.54) 52%, rgba(8, 7, 6, 0.18) 100%),
+      url("../img/trekking-series-poster.jpg?v=20261213q") center top / cover no-repeat;
+  }
+}
+
+/* Lower the trekking frame so the climber is visible down to the waist */
+.trekking-series-video {
+  object-position: center 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atl-series-head.trekking-series-head {
+    background:
+      linear-gradient(90deg, rgba(8, 7, 6, 0.84) 0%, rgba(8, 7, 6, 0.54) 52%, rgba(8, 7, 6, 0.18) 100%),
+      url("../img/trekking-series-poster.jpg?v=20261213q") center 50% / cover no-repeat;
+  }
+}
+
+/* Trekking title band: match the supplied 1274 x 440 crop, keeping the upper part */
+.trekking-series-video {
+  object-position: center top;
+}
+
+@media (min-width: 761px) {
+  .theme-atelier .atl-series-head.trekking-series-head {
+    aspect-ratio: 1274 / 440;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atl-series-head.trekking-series-head {
+    background:
+      linear-gradient(90deg, rgba(8, 7, 6, 0.84) 0%, rgba(8, 7, 6, 0.54) 52%, rgba(8, 7, 6, 0.18) 100%),
+      url("../img/trekking-series-poster.jpg?v=20261213q") center top / cover no-repeat;
+  }
+}

@@ -2302,3 +2302,24 @@ body.page-collection {
 .theme-atelier .factory-figure img {
   aspect-ratio: 4 / 3;
 }
+
+/* Further increase all four sides of the five series title bands by 60% from the current spacing */
+.atl-series-head.black-series-head,
+.atl-series-head.colour-series-head,
+.atl-series-head.break-jump-series-head,
+.atl-series-head.shafts-series-head,
+.atl-series-head.trekking-series-head {
+  padding-block: clamp(80.64px, 11.76vw, 147.84px);
+  padding-inline: clamp(53.76px, 7.84vw, 98.56px);
+}
+
+@media (max-width: 760px) {
+  .atl-series-head.black-series-head,
+  .atl-series-head.colour-series-head,
+  .atl-series-head.break-jump-series-head,
+  .atl-series-head.shafts-series-head,
+  .atl-series-head.trekking-series-head {
+    padding-block: 73.92px;
+    padding-inline: 49.28px;
+  }
+}

@@ -1994,3 +1994,75 @@ html {
       url("../img/trekking-series-poster.jpg?v=20261213d") center / cover no-repeat;
   }
 }
+
+/* Break & jump title background video */
+.atl-series-head.break-jump-series-head {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  margin-top: 0;
+  padding: clamp(24px, 3.5vw, 44px);
+  border: 0;
+  background: var(--ink);
+}
+
+.break-jump-series-video {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.break-jump-series-video-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(8, 7, 6, 0.84) 0%, rgba(8, 7, 6, 0.54) 52%, rgba(8, 7, 6, 0.18) 100%);
+  pointer-events: none;
+}
+
+.atl-series-head.break-jump-series-head > div,
+.atl-series-head.break-jump-series-head > p {
+  position: relative;
+  z-index: 2;
+}
+
+.theme-atelier .break-jump-series-head .eyebrow {
+  color: var(--brass);
+}
+
+.theme-atelier .break-jump-series-head h2,
+.theme-atelier .break-jump-series-head h2 em {
+  color: var(--paper);
+}
+
+.theme-atelier .break-jump-series-head > p {
+  color: rgba(244, 240, 232, 0.92);
+  padding: 10px 12px;
+  border: 1px solid rgba(244, 240, 232, 0.16);
+  background: rgba(8, 7, 6, 0.40);
+  text-shadow: 0 1px 12px rgba(8, 7, 6, 0.55);
+}
+
+@media (max-width: 760px) {
+  .break-jump-series-video-veil {
+    background:
+      linear-gradient(180deg, rgba(8, 7, 6, 0.80) 0%, rgba(8, 7, 6, 0.48) 58%, rgba(8, 7, 6, 0.28) 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .break-jump-series-video {
+    display: none;
+  }
+
+  .atl-series-head.break-jump-series-head {
+    background:
+      linear-gradient(90deg, rgba(8, 7, 6, 0.84) 0%, rgba(8, 7, 6, 0.54) 52%, rgba(8, 7, 6, 0.18) 100%),
+      url("../img/break-jump-poster.jpg?v=20261213e") center / cover no-repeat;
+  }
+}

@@ -2323,3 +2323,24 @@ body.page-collection {
     padding-inline: 49.28px;
   }
 }
+
+/* Additional 40% increase on all four sides of the five series title bands */
+.atl-series-head.black-series-head,
+.atl-series-head.colour-series-head,
+.atl-series-head.break-jump-series-head,
+.atl-series-head.shafts-series-head,
+.atl-series-head.trekking-series-head {
+  padding-block: clamp(112.896px, 16.464vw, 206.976px);
+  padding-inline: clamp(75.264px, 10.976vw, 137.984px);
+}
+
+@media (max-width: 760px) {
+  .atl-series-head.black-series-head,
+  .atl-series-head.colour-series-head,
+  .atl-series-head.break-jump-series-head,
+  .atl-series-head.shafts-series-head,
+  .atl-series-head.trekking-series-head {
+    padding-block: 103.488px;
+    padding-inline: 68.992px;
+  }
+}

@@ -2138,3 +2138,24 @@ html {
       url("../img/shafts-series-poster.jpg?v=20261213f") center / cover no-repeat;
   }
 }
+
+/* Increase the vertical breathing room of the five series title bands by 20% */
+.atl-series-head.black-series-head,
+.atl-series-head.colour-series-head,
+.atl-series-head.break-jump-series-head,
+.atl-series-head.shafts-series-head,
+.atl-series-head.trekking-series-head {
+  padding-block: clamp(28.8px, 4.2vw, 52.8px);
+  padding-inline: clamp(24px, 3.5vw, 44px);
+}
+
+@media (max-width: 760px) {
+  .atl-series-head.black-series-head,
+  .atl-series-head.colour-series-head,
+  .atl-series-head.break-jump-series-head,
+  .atl-series-head.shafts-series-head,
+  .atl-series-head.trekking-series-head {
+    padding-block: 26.4px;
+    padding-inline: 22px;
+  }
+}

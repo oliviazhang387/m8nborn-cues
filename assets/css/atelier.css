@@ -2430,3 +2430,46 @@ body.page-collection {
     text-align: left;
   }
 }
+
+/* New moonlit black-series video: dark veil and light type */
+.theme-atelier .black-series-head .black-series-video-veil {
+  background:
+    linear-gradient(90deg, rgba(6, 8, 12, 0.88) 0%, rgba(6, 8, 12, 0.58) 52%, rgba(6, 8, 12, 0.18) 100%);
+}
+
+.theme-atelier .black-series-head h2,
+.theme-atelier .black-series-head h2 em {
+  color: var(--paper);
+}
+
+.theme-atelier .black-series-head .black-theme-copy {
+  border-color: rgba(244, 240, 232, 0.18);
+  background: rgba(7, 10, 16, 0.54);
+}
+
+.theme-atelier .black-series-head .theme-label {
+  color: rgba(244, 240, 232, 0.56);
+}
+
+.theme-atelier .black-series-head .theme-name {
+  color: var(--paper);
+}
+
+.theme-atelier .black-series-head .theme-slogan {
+  color: rgba(244, 240, 232, 0.88);
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-series-head .black-series-video-veil {
+    background:
+      linear-gradient(180deg, rgba(6, 8, 12, 0.84) 0%, rgba(6, 8, 12, 0.52) 58%, rgba(6, 8, 12, 0.24) 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-atelier .atl-series-head.black-series-head {
+    background:
+      linear-gradient(90deg, rgba(6, 8, 12, 0.88) 0%, rgba(6, 8, 12, 0.58) 52%, rgba(6, 8, 12, 0.18) 100%),
+      url("../img/black-series-background.jpg?v=20261213p") center / cover no-repeat;
+  }
+}

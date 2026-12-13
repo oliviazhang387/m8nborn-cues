@@ -1870,3 +1870,55 @@ html {
       url("../img/black-series-background.jpg?v=20261213a") center / cover no-repeat;
   }
 }
+
+/* Colour title background video */
+.atl-series-head.colour-series-head {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--ink);
+}
+
+.colour-series-video {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.colour-series-video-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(8, 7, 6, 0.82) 0%, rgba(8, 7, 6, 0.52) 52%, rgba(8, 7, 6, 0.18) 100%);
+  pointer-events: none;
+}
+
+.atl-series-head.colour-series-head > div,
+.atl-series-head.colour-series-head > p {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 760px) {
+  .colour-series-video-veil {
+    background:
+      linear-gradient(180deg, rgba(8, 7, 6, 0.78) 0%, rgba(8, 7, 6, 0.40) 58%, rgba(8, 7, 6, 0.26) 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .colour-series-video {
+    display: none;
+  }
+
+  .atl-series-head.colour-series-head {
+    background:
+      linear-gradient(90deg, rgba(8, 7, 6, 0.82) 0%, rgba(8, 7, 6, 0.52) 52%, rgba(8, 7, 6, 0.18) 100%),
+      url("../img/colour-series-background.jpg?v=20261212f") center / cover no-repeat;
+  }
+}

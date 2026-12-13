@@ -2297,3 +2297,8 @@ body.page-collection {
     padding-inline: 30.8px;
   }
 }
+
+/* Factory gallery: new landscape factory photos */
+.theme-atelier .factory-figure img {
+  aspect-ratio: 4 / 3;
+}

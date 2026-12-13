@@ -2365,3 +2365,24 @@ body.page-collection {
 @media (max-width: 760px) {
   .badge-bottom-arc { display: none; }
 }
+
+/* Reduce all four sides of the five series title bands by 30% from the current spacing */
+.atl-series-head.black-series-head,
+.atl-series-head.colour-series-head,
+.atl-series-head.break-jump-series-head,
+.atl-series-head.shafts-series-head,
+.atl-series-head.trekking-series-head {
+  padding-block: clamp(79.0272px, 11.5248vw, 144.8832px);
+  padding-inline: clamp(52.6848px, 7.6832vw, 96.5888px);
+}
+
+@media (max-width: 760px) {
+  .atl-series-head.black-series-head,
+  .atl-series-head.colour-series-head,
+  .atl-series-head.break-jump-series-head,
+  .atl-series-head.shafts-series-head,
+  .atl-series-head.trekking-series-head {
+    padding-block: 72.4416px;
+    padding-inline: 48.2944px;
+  }
+}

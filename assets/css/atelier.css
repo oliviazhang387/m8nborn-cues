@@ -3101,3 +3101,18 @@ body.page-collection {
 .theme-atelier .contact-card--wa .wa-phone {
   font-size: 16px;
 }
+
+/* Theme 2: reduce the top spacing by 20%; Theme 3: reduce the bottom spacing by 30% */
+.theme-atelier .atl-series-head.colour-series-head {
+  padding-top: 24px;
+}
+
+.theme-atelier .atl-series-head.break-jump-series-head {
+  padding-bottom: calc(clamp(79.0272px, 11.5248vw, 144.8832px) * 0.7);
+}
+
+@media (min-width: 761px) {
+  .theme-atelier .atl-series-head.break-jump-series-head {
+    aspect-ratio: 1282 / 586;
+  }
+}

@@ -2780,3 +2780,80 @@ body.page-collection {
 .theme-atelier .black-series-head .black-slogan {
   max-width: 100%;
 }
+
+/* Colour theme: stacked left copy and a 20% taller background */
+.theme-atelier .atl-series-head.colour-series-head {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  padding-block: clamp(94.83px, 13.83vw, 173.86px);
+}
+
+.theme-atelier .colour-head-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 400px;
+  width: 100%;
+}
+
+.theme-atelier .colour-series-head h2 {
+  margin: 0;
+  font-size: 48px;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  color: var(--paper);
+}
+
+.theme-atelier .colour-series-head .colour-slogan {
+  max-width: 100%;
+  margin-top: 14px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: rgba(244, 240, 232, 0.92);
+  font-size: 32px;
+  line-height: 1.25;
+  text-align: left;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .colour-series-head {
+    padding-block: 87px;
+  }
+
+  .theme-atelier .colour-head-copy {
+    max-width: 100%;
+  }
+
+  .theme-atelier .colour-series-head h2 {
+    font-size: 34px;
+  }
+
+  .theme-atelier .colour-series-head .colour-slogan {
+    font-size: 19px;
+  }
+}
+
+/* Move the Spectrum copy up by three text-line positions without changing the band height */
+.theme-atelier .atl-series-head.colour-series-head {
+  padding-top: 30px;
+  padding-bottom: calc(2 * clamp(94.83px, 13.83vw, 173.86px) - 30px);
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .atl-series-head.colour-series-head {
+    padding-top: 16px;
+    padding-bottom: 158px;
+  }
+}
+
+/* Move the Spectrum copy one text-line position to the left */
+.theme-atelier .atl-series-head.colour-series-head {
+  padding-left: 48px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .atl-series-head.colour-series-head {
+    padding-left: 28px;
+  }
+}

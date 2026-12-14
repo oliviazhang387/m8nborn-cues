@@ -58,7 +58,7 @@
 
 COLLECTION 页最后是 **The M8 family** 全系列图，使用 `assets/img/tech-range.jpg`。
 
-共 **33 款成品**：20 款打杆 + 10 款冲跳杆 + 3 款登山杖；前支和加长把为分类展示。没有独立产品详情页，产品卡片的 **Inquire** 进入 CONTACT。
+共 **34 款成品**：20 款打杆 + 11 款冲跳杆 + 3 款登山杖；前支和加长把为分类展示。没有独立产品详情页，产品卡片的 **Inquire** 进入 CONTACT。
 
 ## COLLECTION 页面结构
 

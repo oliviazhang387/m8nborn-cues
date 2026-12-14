@@ -3076,3 +3076,18 @@ body.page-collection {
     font-size: 22px;
   }
 }
+
+/* CTA: lead copy moved below the heading */
+.theme-atelier .cta-copy .cta-lead {
+  max-width: 42ch;
+  margin-top: 18px;
+  color: rgba(244, 240, 232, 0.6);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .cta-copy .cta-lead {
+    max-width: 48ch;
+  }
+}

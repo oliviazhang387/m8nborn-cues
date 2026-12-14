@@ -2666,3 +2666,29 @@ body.page-collection {
     aspect-ratio: 719 / 706;
   }
 }
+
+/* Shafts & extensions: use the 721 x 359 crater crop */
+.shafts-series-video {
+  object-position: center 55%;
+}
+
+@media (min-width: 761px) {
+  .theme-atelier .atl-series-head.shafts-series-head {
+    aspect-ratio: 721 / 359;
+  }
+}
+
+/* Shafts band: halve the vertical height from the 721 x 359 version */
+@media (min-width: 761px) {
+  .theme-atelier .atl-series-head.shafts-series-head {
+    aspect-ratio: 721 / 180;
+    padding-block: clamp(24px, 2.8vw, 44px);
+  }
+}
+
+/* Shafts band: add 10% back to the reduced height */
+@media (min-width: 761px) {
+  .theme-atelier .atl-series-head.shafts-series-head {
+    aspect-ratio: 721 / 198;
+  }
+}

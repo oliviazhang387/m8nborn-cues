@@ -2707,3 +2707,22 @@ body.page-collection {
     white-space: normal;
   }
 }
+
+/* Collection custom-build note */
+.collection-note-copy {
+  max-width: 62ch;
+}
+.atl-collection-note .note-title {
+  margin: 0 0 4px;
+  color: var(--paper);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+.atl-collection-note .note-detail {
+  margin: 0;
+  color: rgba(244, 240, 232, 0.62);
+  font-size: 12px;
+  line-height: 1.7;
+}

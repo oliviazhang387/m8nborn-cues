@@ -2552,3 +2552,18 @@ body.page-collection {
       url("../img/break-jump-poster.jpg?v=20261214a") center top / cover no-repeat;
   }
 }
+
+/* Single-line wordmark must override the theme's .brand-word size */
+.theme-atelier .brand-word.brand-word--full {
+  font-size: clamp(13px, 1.74vw, 25px);
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+  .theme-atelier .brand-word.brand-word--full {
+    font-size: 9px;
+    letter-spacing: -0.015em;
+    line-height: 1;
+  }
+}

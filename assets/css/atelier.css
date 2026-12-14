@@ -2770,3 +2770,13 @@ body.page-collection {
     font-size: 19px;
   }
 }
+
+/* Keep the Shadow Flow copy inside the left-hand red box area */
+.theme-atelier .black-head-copy {
+  max-width: 400px;
+  width: 100%;
+}
+
+.theme-atelier .black-series-head .black-slogan {
+  max-width: 100%;
+}

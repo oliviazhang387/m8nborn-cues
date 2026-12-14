@@ -2567,3 +2567,8 @@ body.page-collection {
     line-height: 1;
   }
 }
+
+/* Series bar without the old M8 / Carbon cue systems label */
+.series-bar-links {
+  margin-left: auto;
+}

@@ -3091,3 +3091,13 @@ body.page-collection {
     max-width: 48ch;
   }
 }
+
+/* WhatsApp card: reduce the large English copy by 30% */
+.theme-atelier .contact-card--wa h2 {
+  font-size: clamp(1.4rem, 2.94vw, 2.94rem);
+}
+
+/* WhatsApp card: enlarge the phone number by 15% */
+.theme-atelier .contact-card--wa .wa-phone {
+  font-size: 16px;
+}

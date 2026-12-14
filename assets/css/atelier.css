@@ -3061,3 +3061,18 @@ body.page-collection {
     font-size: 19px;
   }
 }
+
+/* Footer warranty copy without the wordmark */
+.theme-atelier .footer-brand p {
+  max-width: 36ch;
+  margin-top: 0;
+  color: rgba(244, 240, 232, 0.56);
+  font-size: 30px;
+  line-height: 1.35;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .footer-brand p {
+    font-size: 22px;
+  }
+}

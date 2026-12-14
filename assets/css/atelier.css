@@ -2692,3 +2692,18 @@ body.page-collection {
     aspect-ratio: 721 / 198;
   }
 }
+
+/* Theme override: keep the long footer wordmark inside its column */
+.theme-atelier .footer-wordmark.footer-wordmark--long {
+  font-size: clamp(1.6rem, 2vw, 2rem);
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+  .theme-atelier .footer-wordmark.footer-wordmark--long {
+    font-size: 1.6rem;
+    white-space: normal;
+  }
+}

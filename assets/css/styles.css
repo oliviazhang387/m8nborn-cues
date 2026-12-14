@@ -3725,3 +3725,36 @@ body.page-home .wa-float {
     line-height: 1;
   }
 }
+
+/* Longer footer wordmark */
+.footer-wordmark.footer-wordmark--long {
+  font-size: clamp(2rem, 3vw, 3.2rem);
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+@media (max-width: 560px) {
+  .footer-wordmark.footer-wordmark--long {
+    font-size: 1.8rem;
+  }
+}
+
+@media (min-width: 561px) {
+  .footer-wordmark.footer-wordmark--long {
+    font-size: clamp(1.9rem, 2.4vw, 2.4rem);
+  }
+}
+
+@media (min-width: 561px) {
+  .footer-wordmark.footer-wordmark--long {
+    font-size: clamp(1.7rem, 2vw, 2rem);
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 561px) {
+  .footer-wordmark.footer-wordmark--long {
+    font-size: clamp(1.4rem, 1.7vw, 1.7rem);
+    white-space: nowrap;
+  }
+}

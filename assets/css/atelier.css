@@ -2630,3 +2630,13 @@ body.page-collection {
     max-width: 26ch;
   }
 }
+
+/* Larger curved type inside the cover badge */
+.badge-bottom-arc .badge-top-text {
+  font-size: 22px;
+  letter-spacing: 1.2px;
+}
+.badge-bottom-arc .badge-bottom-text {
+  font-size: 18px;
+  letter-spacing: 0.8px;
+}

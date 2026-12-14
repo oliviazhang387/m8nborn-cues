@@ -77,8 +77,8 @@ COLLECTION 页最后是 **The M8 family** 全系列图，使用 `assets/img/tech
 ```text
 .
 ├── index.html              # COLLECTION（首页）
-├── products.html           # 旧地址跳转页
 ├── about.html
+├── products.html           # 旧地址跳转页
 ├── faq.html
 ├── contact.html
 ├── robots.txt

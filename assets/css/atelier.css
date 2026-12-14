@@ -2726,3 +2726,47 @@ body.page-collection {
   font-size: 12px;
   line-height: 1.7;
 }
+
+/* Shadow Flow type block: top-left stacked, smaller label/title, larger slogan */
+.theme-atelier .atl-series-head.black-series-head {
+  align-items: start;
+  padding-top: clamp(28px, 3.2vw, 48px);
+}
+
+.theme-atelier .black-head-copy {
+  align-self: start;
+}
+
+.theme-atelier .black-series-head .eyebrow {
+  margin-bottom: 8px;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  line-height: 1.2;
+}
+
+.theme-atelier .black-series-head h2 {
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.theme-atelier .black-series-head .black-slogan {
+  max-width: 40ch;
+  margin-top: 14px;
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-series-head .eyebrow {
+    font-size: 11px;
+  }
+
+  .theme-atelier .black-series-head h2 {
+    font-size: 34px;
+  }
+
+  .theme-atelier .black-series-head .black-slogan {
+    font-size: 19px;
+  }
+}

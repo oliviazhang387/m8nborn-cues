@@ -3427,3 +3427,24 @@ body.page-collection {
     font-size: 10.64px;
   }
 }
+
+/* Black theme: background 30% taller, top/bottom spacing +30%; slogan 10% smaller on one line */
+@media (min-width: 1000px) {
+  .theme-atelier .atl-series-head.black-series-head {
+    aspect-ratio: 1304 / 400;
+    padding-top: 39px;
+    padding-bottom: calc(clamp(79.0272px, 11.5248vw, 144.8832px) * 1.3);
+  }
+}
+
+.theme-atelier .black-series-head .black-slogan {
+  font-size: 20.736px;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-series-head .black-slogan {
+    font-size: 12.24px;
+    white-space: normal;
+  }
+}

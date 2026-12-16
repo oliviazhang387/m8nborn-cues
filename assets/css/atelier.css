@@ -3481,3 +3481,14 @@ body.page-collection {
     white-space: normal;
   }
 }
+
+/* Match the Colour headline size to the Black headline (54px) */
+.theme-atelier .colour-series-head h2 {
+  font-size: 54px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .colour-series-head h2 {
+    font-size: 38px;
+  }
+}

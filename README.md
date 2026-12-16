@@ -58,14 +58,14 @@
 
 COLLECTION 页最后是 **The M8 family** 全系列图，使用 `assets/img/tech-range.jpg`。
 
-共 **36 款成品**：20 款打杆 + 13 款冲跳杆 + 3 款登山杖；前支和加长把为分类展示。没有独立产品详情页，产品卡片的 **Inquire** 进入 CONTACT。
+共 **38 款成品**：20 款打杆 + 15 款冲跳杆 + 3 款登山杖；前支和加长把为分类展示。没有独立产品详情页，产品卡片的 **Inquire** 进入 CONTACT。
 
 ## COLLECTION 页面结构
 
 1. 顶部整幅球杆背景 + `Four categories. One standard.`
 2. Series 01 / Black：8 张黑杆产品卡
 3. Series 01 / Colour：12 张彩色打杆产品卡
-3. Series 02 / Break & jump：13 张产品卡
+3. Series 02 / Break & jump：15 张产品卡
 4. Series 03 + 04：Shafts & extensions，前支 4 图 + 全碳加长把 2 图
 5. Full range：The M8 family
 6. 页脚

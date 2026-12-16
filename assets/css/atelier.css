@@ -3492,3 +3492,50 @@ body.page-collection {
     font-size: 38px;
   }
 }
+
+/* Footer type tweaks and labelled contact rows */
+.theme-atelier .footer-brand p {
+  font-size: 21px;
+}
+
+@media (min-width: 1000px) {
+  .theme-atelier .footer-top {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr) minmax(0, 1fr);
+  }
+}
+
+.footer-inline-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .footer-brand p {
+    font-size: 15.4px;
+  }
+}
+
+/* Email and WeChat stacked, left aligned */
+.footer-inline-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+/* Collection note text 40% larger */
+.theme-atelier .collection-note-copy .note-title {
+  font-size: 36.4px;
+}
+
+.theme-atelier .collection-note-copy .note-detail {
+  font-size: 16.8px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .collection-note-copy .note-title {
+    font-size: 28px;
+  }
+}

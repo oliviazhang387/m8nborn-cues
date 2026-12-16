@@ -3448,3 +3448,14 @@ body.page-collection {
     white-space: normal;
   }
 }
+
+/* All five theme backgrounds unified to the first (Black) 1304x400 size */
+@media (min-width: 1000px) {
+  .theme-atelier .atl-series-head.black-series-head,
+  .theme-atelier .atl-series-head.colour-series-head,
+  .theme-atelier .atl-series-head.break-jump-series-head,
+  .theme-atelier .atl-series-head.shafts-series-head {
+    aspect-ratio: 1304 / 400;
+    padding-bottom: 0;
+  }
+}

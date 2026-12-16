@@ -3539,3 +3539,43 @@ body.page-collection {
     font-size: 28px;
   }
 }
+
+/* Family section: new heading, compact detail, no right-hand paragraph */
+.theme-atelier .atl-family-head {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+
+.theme-atelier .atl-family-head h2 {
+  margin-top: 6px;
+  font-size: clamp(3rem, 5.6vw, 5rem);
+}
+
+.theme-atelier .atl-family-head .family-detail {
+  max-width: 46ch;
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .atl-family-head h2 {
+    font-size: 48px;
+  }
+
+  .theme-atelier .atl-family-head .family-detail {
+    font-size: 15px;
+  }
+}
+
+/* Family detail 20% larger */
+.theme-atelier .atl-family-head .family-detail {
+  font-size: 21.6px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .atl-family-head .family-detail {
+    font-size: 18px;
+  }
+}

@@ -3470,3 +3470,14 @@ body.page-collection {
     font-size: 12.236px;
   }
 }
+
+/* Trekking slogan on one line */
+.theme-atelier .trekking-series-head .trekking-slogan {
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .trekking-series-head .trekking-slogan {
+    white-space: normal;
+  }
+}

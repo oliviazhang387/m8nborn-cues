@@ -3629,3 +3629,10 @@ body.page-collection {
     padding-top: 24px;
   }
 }
+
+/* FACTORY gallery: two rows of four */
+@media (min-width: 900px) {
+  .theme-atelier .factory-strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

@@ -3283,3 +3283,104 @@ body.page-collection {
     margin-top: -13px;
   }
 }
+
+/* Apply the final Black layout to the remaining series themes */
+.theme-atelier .colour-head-copy {
+  transform: translateX(-48px);
+}
+
+.theme-atelier .break-head-copy,
+.theme-atelier .shafts-head-copy,
+.theme-atelier .trekking-head-copy {
+  transform: translateX(calc(-1 * clamp(52.6848px, 7.6832vw, 96.5888px)));
+}
+
+.theme-atelier .colour-series-head .eyebrow,
+.theme-atelier .break-jump-series-head .eyebrow,
+.theme-atelier .shafts-series-head .eyebrow,
+.theme-atelier .trekking-series-head .eyebrow {
+  margin-left: 0;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  line-height: 1.2;
+  text-transform: none;
+}
+
+.theme-atelier .colour-series-head .eyebrow::before,
+.theme-atelier .break-jump-series-head .eyebrow::before,
+.theme-atelier .shafts-series-head .eyebrow::before,
+.theme-atelier .trekking-series-head .eyebrow::before {
+  display: none;
+}
+
+.theme-atelier .colour-series-head h2,
+.theme-atelier .colour-series-head .colour-slogan,
+.theme-atelier .break-jump-series-head h2,
+.theme-atelier .break-jump-series-head .break-slogan,
+.theme-atelier .shafts-series-head h2,
+.theme-atelier .shafts-series-head .shafts-slogan,
+.theme-atelier .trekking-series-head h2,
+.theme-atelier .trekking-series-head .trekking-slogan {
+  margin-left: 21px;
+}
+
+.theme-atelier .break-jump-series-head .eyebrow,
+.theme-atelier .shafts-series-head .eyebrow,
+.theme-atelier .trekking-series-head .eyebrow {
+  transform: translateY(-16px);
+}
+
+.theme-atelier .break-jump-series-head h2,
+.theme-atelier .shafts-series-head h2,
+.theme-atelier .trekking-series-head h2 {
+  margin-top: -16px;
+}
+
+.theme-atelier .colour-series-head .colour-slogan,
+.theme-atelier .break-jump-series-head .break-slogan,
+.theme-atelier .shafts-series-head .shafts-slogan,
+.theme-atelier .trekking-series-head .trekking-slogan {
+  font-size: 25.6px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .colour-head-copy {
+    transform: translateX(-28px);
+  }
+
+  .theme-atelier .break-head-copy,
+  .theme-atelier .shafts-head-copy,
+  .theme-atelier .trekking-head-copy {
+    transform: translateX(-48px);
+  }
+
+  .theme-atelier .colour-series-head h2,
+  .theme-atelier .colour-series-head .colour-slogan,
+  .theme-atelier .break-jump-series-head h2,
+  .theme-atelier .break-jump-series-head .break-slogan,
+  .theme-atelier .shafts-series-head h2,
+  .theme-atelier .shafts-series-head .shafts-slogan,
+  .theme-atelier .trekking-series-head h2,
+  .theme-atelier .trekking-series-head .trekking-slogan {
+    margin-left: 18px;
+  }
+
+  .theme-atelier .break-jump-series-head .eyebrow,
+  .theme-atelier .shafts-series-head .eyebrow,
+  .theme-atelier .trekking-series-head .eyebrow {
+    transform: translateY(-13px);
+  }
+
+  .theme-atelier .break-jump-series-head h2,
+  .theme-atelier .shafts-series-head h2,
+  .theme-atelier .trekking-series-head h2 {
+    margin-top: -13px;
+  }
+
+  .theme-atelier .colour-series-head .colour-slogan,
+  .theme-atelier .break-jump-series-head .break-slogan,
+  .theme-atelier .shafts-series-head .shafts-slogan,
+  .theme-atelier .trekking-series-head .trekking-slogan {
+    font-size: 15.2px;
+  }
+}

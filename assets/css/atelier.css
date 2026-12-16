@@ -3396,85 +3396,34 @@ body.page-collection {
   }
 }
 
-/* Unify all five theme backgrounds to the first (Black) background size */
-@media (min-width: 1000px) {
-  .theme-atelier .atl-series-head.black-series-head,
-  .theme-atelier .atl-series-head.colour-series-head,
-  .theme-atelier .atl-series-head.break-jump-series-head,
-  .theme-atelier .atl-series-head.shafts-series-head,
-  .theme-atelier .atl-series-head.trekking-series-head {
-    aspect-ratio: 1304 / 308;
-    padding-bottom: 0;
+/* Spectrum Dynasty Collection: one line, 20% smaller */
+.theme-atelier .colour-series-head h2 {
+  font-size: 38.4px;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .colour-series-head h2 {
+    font-size: 27.2px;
+    white-space: normal;
   }
 }
 
-/* Keep the 1304x308 frame but re-center the 03-05 backgrounds on their key subjects */
-.theme-atelier .break-jump-series-video {
-  object-position: center 56%;
+/* Spectrum Dynasty and slogan reduced another 30% */
+.theme-atelier .colour-series-head h2 {
+  font-size: 26.88px;
 }
 
-.theme-atelier .shafts-series-video {
-  object-position: center 65%;
+.theme-atelier .colour-series-head .colour-slogan {
+  font-size: 17.92px;
 }
 
-.theme-atelier .trekking-series-video {
-  object-position: center 65%;
-}
-
-/* Refined cropping for the 1304x308 frames */
-.theme-atelier .break-jump-series-video {
-  object-position: center 50%;
-}
-
-.theme-atelier .shafts-series-video {
-  object-position: center 65%;
-}
-
-.theme-atelier .trekking-series-video {
-  object-position: center 40%;
-}
-
-/* Final crop positions: keep heads/primary subjects in frame */
-.theme-atelier .break-jump-series-video {
-  object-position: center 38%;
-}
-
-.theme-atelier .shafts-series-video {
-  object-position: center 65%;
-}
-
-.theme-atelier .trekking-series-video {
-  object-position: center 15%;
-}
-
-/* Crop balance between the subject and the action area */
-.theme-atelier .break-jump-series-video {
-  object-position: center 30%;
-}
-
-.theme-atelier .trekking-series-video {
-  object-position: center 30%;
-}
-
-/* Trekking crop: keep the giant's head and upper body in frame */
-.theme-atelier .trekking-series-video {
-  object-position: center 15%;
-}
-
-/* Break & Trekking: show the full frame inside the 308px bar over a blurred backdrop */
-@media (min-width: 1000px) {
-  .theme-atelier .break-jump-series-head {
-    background: #05070c url("../img/break-jump-blur-bg.jpg") center / cover no-repeat;
+@media (max-width: 760px) {
+  .theme-atelier .colour-series-head h2 {
+    font-size: 19.04px;
   }
 
-  .theme-atelier .trekking-series-head {
-    background: #05070c url("../img/trekking-blur-bg.jpg") center / cover no-repeat;
-  }
-
-  .theme-atelier .break-jump-series-video,
-  .theme-atelier .trekking-series-video {
-    object-fit: contain;
-    object-position: center;
-    background: transparent;
+  .theme-atelier .colour-series-head .colour-slogan {
+    font-size: 10.64px;
   }
 }

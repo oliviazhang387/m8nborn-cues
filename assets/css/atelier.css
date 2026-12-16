@@ -3203,3 +3203,83 @@ body.page-collection {
     font-size: 17px;
   }
 }
+
+/* Series label in title case; headline and slogan aligned under the "r" of Series */
+.theme-atelier .black-head-copy {
+  transform: translateX(calc(-1 * clamp(52.6848px, 7.6832vw, 96.5888px)));
+}
+
+.theme-atelier .black-series-head .eyebrow {
+  margin-left: 0;
+  text-transform: none;
+}
+
+.theme-atelier .black-series-head h2,
+.theme-atelier .black-series-head .black-slogan {
+  margin-left: 19px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-head-copy {
+    transform: translateX(-48px);
+  }
+
+  .theme-atelier .black-series-head h2,
+  .theme-atelier .black-series-head .black-slogan {
+    margin-left: 16px;
+  }
+}
+
+/* Exact alignment under the "r" of Series 01 (Se width measured 20.8px) */
+.theme-atelier .black-series-head h2,
+.theme-atelier .black-series-head .black-slogan {
+  margin-left: 21px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-series-head h2,
+  .theme-atelier .black-series-head .black-slogan {
+    margin-left: 18px;
+  }
+}
+
+/* Series 01 raised by one label line */
+.theme-atelier .black-series-head .eyebrow {
+  transform: translateY(-16px);
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-series-head .eyebrow {
+    transform: translateY(-13px);
+  }
+}
+
+/* Black theme: raise the whole text block and reduce the slogan another 20% */
+.theme-atelier .atl-series-head.black-series-head {
+  padding-top: 30px;
+}
+
+.theme-atelier .black-series-head .black-slogan {
+  font-size: 23.04px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .atl-series-head.black-series-head {
+    padding-top: 14px;
+  }
+
+  .theme-atelier .black-series-head .black-slogan {
+    font-size: 13.6px;
+  }
+}
+
+/* Bring Shadow Flow and its slogan up one line to tighten the gap under Series 01 */
+.theme-atelier .black-series-head h2 {
+  margin-top: -16px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-series-head h2 {
+    margin-top: -13px;
+  }
+}

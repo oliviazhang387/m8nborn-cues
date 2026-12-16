@@ -3579,3 +3579,53 @@ body.page-collection {
     font-size: 18px;
   }
 }
+
+/* FACTORY hero: title to the top, copy under it, no eyebrow/lead */
+.theme-atelier .page-header.factory-hero {
+  padding-top: clamp(20px, 2.2vw, 30px);
+}
+
+.theme-atelier .page-header.factory-hero .wrap {
+  align-items: start;
+}
+
+.theme-atelier .page-header.factory-hero h1 {
+  margin-top: 0;
+}
+
+.theme-atelier .factory-hero-lead {
+  max-width: 46ch;
+  margin-top: 18px;
+  color: rgba(244, 240, 232, 0.62);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.theme-atelier .page-header.factory-hero .page-header-side {
+  padding-bottom: 0;
+}
+
+.theme-atelier .page-header.factory-hero .page-header-side .text-link {
+  margin-top: 0;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .page-header.factory-hero {
+    padding-top: 20px;
+  }
+}
+
+/* FACTORY: tighten space between the building image and the workshop heading */
+.theme-atelier .about-hero {
+  padding-bottom: 0;
+}
+
+.theme-atelier .about-hero + .section {
+  padding-top: 28px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .about-hero + .section {
+    padding-top: 24px;
+  }
+}

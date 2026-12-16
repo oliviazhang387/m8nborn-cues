@@ -3459,3 +3459,14 @@ body.page-collection {
     padding-bottom: 0;
   }
 }
+
+/* Colour slogan 15% larger */
+.theme-atelier .colour-series-head .colour-slogan {
+  font-size: 20.608px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .colour-series-head .colour-slogan {
+    font-size: 12.236px;
+  }
+}

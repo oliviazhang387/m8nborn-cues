@@ -3161,3 +3161,22 @@ body.page-collection {
     aspect-ratio: 1282 / 506;
   }
 }
+
+/* Shadow Flow: slightly larger title and follow-up line */
+.theme-atelier .black-series-head h2 {
+  font-size: 54px;
+}
+
+.theme-atelier .black-series-head .black-slogan {
+  font-size: 36px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-series-head h2 {
+    font-size: 38px;
+  }
+
+  .theme-atelier .black-series-head .black-slogan {
+    font-size: 21px;
+  }
+}

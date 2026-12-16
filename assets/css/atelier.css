@@ -3384,3 +3384,14 @@ body.page-collection {
     font-size: 15.2px;
   }
 }
+
+/* Shafts & extensions headline on one line */
+.theme-atelier .shafts-series-head h2 {
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .shafts-series-head h2 {
+    white-space: normal;
+  }
+}

@@ -3180,3 +3180,26 @@ body.page-collection {
     font-size: 21px;
   }
 }
+
+/* Series 01 flush to the far left; slogan reduced 20% */
+.theme-atelier .black-series-head {
+  position: relative;
+}
+
+.theme-atelier .black-series-head .eyebrow {
+  margin-left: calc(-1 * clamp(52.6848px, 7.6832vw, 96.5888px));
+}
+
+.theme-atelier .black-series-head .eyebrow::before {
+  display: none;
+}
+
+.theme-atelier .black-series-head .black-slogan {
+  font-size: 28.8px;
+}
+
+@media (max-width: 760px) {
+  .theme-atelier .black-series-head .black-slogan {
+    font-size: 17px;
+  }
+}

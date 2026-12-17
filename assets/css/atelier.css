@@ -3655,3 +3655,35 @@ body.page-collection {
     font-size: clamp(5.6px, 1.8vw, 7px);
   }
 }
+
+/* Mobile series galleries: two cards per view, swipe left for more */
+@media (max-width: 760px) {
+  .theme-atelier .atl-product-grid,
+  .theme-atelier .atl-shaft-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 14px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  .theme-atelier .atl-product-grid::-webkit-scrollbar,
+  .theme-atelier .atl-shaft-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .theme-atelier .atl-product-grid > .atl-card,
+  .theme-atelier .atl-shaft-grid > .atl-shaft-card {
+    flex: 0 0 calc((100% - 14px) / 2);
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+
+  .theme-atelier .atl-product-grid {
+    margin-bottom: 54px;
+  }
+}

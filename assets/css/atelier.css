@@ -3648,3 +3648,10 @@ body.page-collection {
     letter-spacing: 0.03em;
   }
 }
+
+/* Mobile five-series bar: raise label size from 5.8px to 7px at 390px, clamped for narrow phones */
+@media (max-width: 760px) {
+  .theme-atelier .series-bar-links a {
+    font-size: clamp(5.6px, 1.8vw, 7px);
+  }
+}

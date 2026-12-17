@@ -3636,3 +3636,15 @@ body.page-collection {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+
+/* Five-item series bar: keep all labels on one line on small phones */
+@media (max-width: 420px) {
+  .theme-atelier .series-bar-links {
+    gap: 7px;
+  }
+
+  .theme-atelier .series-bar-links a {
+    font-size: 5.8px;
+    letter-spacing: 0.03em;
+  }
+}
